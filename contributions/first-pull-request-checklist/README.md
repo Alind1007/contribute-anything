@@ -2,18 +2,18 @@
 
 Use this before opening a pull request on any open source project.
 
-**Before you write code**
+**Before you start**
 
 - [ ] I read the contributing guide and any policy on AI use.
-- [ ] The issue is open, nobody is assigned, and no open pull request already fixes it.
-- [ ] I can reproduce the problem on the latest version.
+- [ ] If there is an issue, it is open and available to me, and no open pull request already addresses it.
+- [ ] For a bug, I reproduced it on the latest version; for a documentation change, I checked the current text.
 
 **Before you open it**
 
-- [ ] The change fixes one thing, with nothing unrelated in the diff.
+- [ ] The change addresses one thing, with nothing unrelated in the diff.
 - [ ] I ran the project's own tests and checks, and I say so if any didn't run.
 - [ ] I can explain every line without help.
-- [ ] The description says what was wrong, what changed and how I checked it.
+- [ ] The description explains why, what changed and how I checked it.
 - [ ] I disclosed AI help in the way the project asks.
 
 **After you open it**
