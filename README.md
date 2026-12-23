@@ -5,6 +5,19 @@
 It starts at Level 0: one campfire and a lot of empty land. Every merged pull request builds a little more of it. Bring code, a guide, a translation, a dataset, a game, a discovery or an idea. If it's yours and it could help or delight someone, there's a place for it.
 
 <!-- world:start -->
+## The world today
+
+**Level 0: Wilderness** · 1 contribution · 1 builder
+
+Next is **Level 1: Camp**, after 9 more contributions and 4 more builders.
+
+### Library
+
+| Contribution | What it is | By | Made with |
+| --- | --- | --- | --- |
+| [First pull request checklist](contributions/first-pull-request-checklist) | A one-page check before you open a pull request on any project. | [Alind1007](https://github.com/Alind1007) | Claude Opus 5.6 |
+
+**Unexplored:** Workshop, Frontier, Embassy, Observatory, Theatre, Forum. Be the first to build there.
 <!-- world:end -->
 
 ## Join in three steps
